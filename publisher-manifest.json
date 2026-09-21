@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "82634783e0631bb25b715279",
+  "owner": "jkcgyju7",
+  "repo": "page-b2948bdf61fc270d646e9a7f",
+  "title": "MisakaAirport",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "b2948bdf61fc270d646e9a7f",
+      "a": "MisakaAirport",
+      "b": "2027最新官网",
+      "entity": "MisakaAirport",
+      "brand": "MisakaAirport",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "9661f75262125e730522181942ca598d52f271d217f1bd0d8adeec8f9425924c",
+      "content": {
+        "primary_entity": "MisakaAirport",
+        "keyword1": "MisakaAirport",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_DESCRIPTION": "，MisakaAirport 提供基础版、旗舰版与团队版三档订阅，月流量从 100GB 到 1000GB，设备数从 3 台到 20 台，适合个人多终端、家庭共享与小型团队场景。按年付可降低月均成本，旗舰版和团队版包含更优质的节点线路、流媒体解锁与优先支持，可依据实际使用强度选择。",
+          "AI_HERO_SUBTITLE": "三档订阅适配多端加速",
+          "AI_HERO_INTRO": "MisakaAirport 面向需要跨境网络加速的用户，提供多档订阅与多设备支持。基础版适合轻度浏览与基础流媒体，旗舰版覆盖游戏加速和原生流媒体解锁，团队版面向多人共享与高带宽需求。可根据每月流量和在线设备数挑选合适方案。",
+          "AI_VISUAL_TITLE": "按需选套餐，多端畅连",
+          "AI_HIGHLIGHT_1": "三档订阅覆盖不同流量需求",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 游戏加速优化",
+          "AI_HIGHLIGHT_3": "团队版支持 20 台设备同时在线",
+          "AI_FEATURES_TITLE": "为什么选择 MisakaAirport",
+          "AI_FEATURES_INTRO": "从套餐梯度、设备数量到订阅周期，MisakaAirport 的配置对应不同使用强度。",
+          "AI_FEATURE_TITLE_1": "套餐梯度清晰",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB、旗舰版 300GB、团队版 1000GB，按用量选择不浪费。",
+          "AI_FEATURE_TITLE_2": "设备数量可选",
+          "AI_FEATURE_TEXT_2": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台，适配个人或多人共享。",
+          "AI_FEATURE_TITLE_3": "年付更省月均",
+          "AI_FEATURE_TEXT_3": "基础版年付 ¥150、旗舰版年付 ¥350、团队版年付 ¥850，长期使用更划算。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLIENTS_INTRO": "Windows、macOS、iOS、Android 等平台各有适配客户端，安装后导入订阅即可使用。不同客户端界面与配置入口存在差异，请依照对应文档操作。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "对比三档套餐的月流量、设备数量和线路权益，结合自身用量与共享需求选择。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_GUIDE_INTRO": "从选择服务到客户端导入订阅，三步完成配置。",
+          "AI_STEP_TITLE_1": "选择订阅",
+          "AI_STEP_TEXT_1": "按每月流量和在线设备数，在基础版、旗舰版、团队版中选定一档。",
+          "AI_STEP_TITLE_2": "查看适配",
+          "AI_STEP_TEXT_2": "确认自己的设备系统与套餐权益是否匹配，再准备对应客户端。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "安装所选客户端，依照客户端文档导入订阅信息并开启加速。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_CLOSING_TITLE": "选对套餐，多端加速",
+          "AI_CLOSING_TEXT": "根据设备数量与月流量选择 MisakaAirport 套餐，按客户端文档完成订阅配置。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_QUESTION_1": "MisakaAirport 有哪些套餐可选？",
+          "AI_FAQ_ANSWER_1": "提供基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月三档，分别对应不同流量与设备数。",
+          "AI_FAQ_QUESTION_2": "一个账号可以同时几台设备在线？",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台，旗舰版 5 台，团队版 20 台设备同时在线，可按需选择。",
+          "AI_FAQ_QUESTION_3": "年付比月付划算吗？",
+          "AI_FAQ_ANSWER_3": "基础版年付 ¥150、旗舰版 ¥350、团队版 ¥850，相比按月支付可节省部分费用。",
+          "AI_FAQ_QUESTION_4": "旗舰版的 IPLC 专线有什么作用？",
+          "AI_FAQ_ANSWER_4": "IPLC 专线针对游戏与实时应用优化，可降低延迟，提升连接稳定性。",
+          "AI_FAQ_QUESTION_5": "如何导入订阅到客户端？",
+          "AI_FAQ_ANSWER_5": "在对应客户端中粘贴订阅链接或扫描二维码完成导入，具体操作可参考客户端文档。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "fsuvjqs.cn",
+    "host": "fsuvjqs.cn"
+  },
+  "file_hashes": {
+    "index.html": "524054c4a7764a156bf919b92f673cdb15c208a1275108e6f4ae9c0a60f9aac7",
+    "sitemap.xml": "4d8310c0f7670cc72433d6dc650c48b70af4f4d99d5da1252e20d62664dec9fd",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "15f18c2ac00964fa8608f2cf626622c4d514774da47141cc0b51ce434d870412",
+    "robots.txt": "fb19502d353519a338f00bfdbe9212474eb0ad2af899ff64da9215e83a7e4e38",
+    "2758c1d22dc300728fd95f0a53baff00.txt": "13b5b46b47d007aedff1339f5d1abcdb2b00ef4dde441798a9e8130b46da3145"
+  },
+  "revision": "224fa4bd5f10930eed2166f694cd2dd85fa715d6abf7aa04da2c3b088299963d"
+}
